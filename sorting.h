@@ -4,8 +4,8 @@
 #include <vector>
 #include "Movie.h"
 
-void heapSort(std::vector<Movie>& arr);
 void mergeSort(std::vector<Movie>& arr);
 void quickSort(std::vector<Movie>& arr);
+void introSort(std::vector<Movie>& arr);
 
 #endif

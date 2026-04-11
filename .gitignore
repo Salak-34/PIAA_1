@@ -1,3 +1,6 @@
 *.exe
 title.ratings.tsv/
 title.basics.tsv/
+
+*.tsv
+*.svg
